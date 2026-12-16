@@ -1,6 +1,7 @@
 ### Hi there 👋
 
-- ⚡ Software Engineer - ~20 years of exp, last 10 dedicated to Mobile App Development ✨ ✨
+- ⚡ Engineering full stack software since 2004
+- last 10y dedicated to Mobile App Development ✨ ✨
 - 🔭 currently focused on React Native & Platform Development for [Utility NYC](https://utilitynyc.com/);
 - 🌱 learning deep-learning;
 - 💬 Ask me about anything.
