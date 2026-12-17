@@ -1,8 +1,10 @@
 ### Hi there 👋
 
-- ⚡ Engineering full stack software since 2004
-- last 10y dedicated to Mobile App Development ✨ ✨
-- 🔭 currently focused on React Native & Platform Development for [Utility NYC](https://utilitynyc.com/);
+- ⚡ Engineering full stack software since 2004 ✨ ✨
+- 🤖 **engineering context** since 2025 🧑‍🚀
+- 🛜 last 10y dedicated to Mobile App Development 📱 📶
+-
+- 🔭 currently focused on Mobile App Development for [Utility NYC](https://utilitynyc.com/);
 - 🌱 learning deep-learning;
 - 💬 Ask me about anything.
 
